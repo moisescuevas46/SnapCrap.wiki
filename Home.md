@@ -11,5 +11,8 @@ Week of February 7 - 14
 We got the main login and register page up, the register button redirects to the register page where you can enter a username and password, the sign up button doesn't yet register a user since it isn't up with XAMPP yet. The login button does not yet redirect to a login page.
 
 #References
+------------2/5/17-----------------
 Android Basics: https://www.youtube.com/playlist?list=PL-xESccO3NI3QbDsoD7IkPE8B8bsKsXvy
+Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYEBzREDA
+------------2/12/17------------------
 Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYEBzREDA
