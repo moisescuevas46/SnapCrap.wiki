@@ -19,3 +19,5 @@ Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYE
 ------------2/12/17------------------
 
 Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYEBzREDA
+
+Made additional progress on the Menu.
