@@ -21,3 +21,8 @@ Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYE
 Registration: https://www.youtube.com/playlist?list=PL-xESccO3NI3J4iyMgsz2sDDoYEBzREDA
 
 Made additional progress on the Menu.
+
+------------2/19/17-------------------
+Worked on Register User
+Ran into a problem with backendless which slowed down progress
+Fixed the problem this week
