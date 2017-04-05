@@ -26,12 +26,19 @@ Made additional progress on the Menu.
 Worked on Register User
 Ran into a problem with backendless which slowed down progress
 Fixed the problem this week
+
+
 ------------2/26/17-------------------
 Still working on register user
 ran into yet another issue with backendless 
 unable to solve the problem
+
+
 ------------3/7/17--------------------
 Unable to solve the current issue with backendless
 Decided to set up a spoof account to bypass this issue
+
+
 ------------3/14/17-------------------
 Made it so that the register and login page were implemented into the actual main page instead of being its own page so that the user can use the app. The camera button opens up the camera and is able to take pictures.
+
