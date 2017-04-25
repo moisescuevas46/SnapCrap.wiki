@@ -44,3 +44,5 @@ Made it so that the register and login page were implemented into the actual mai
 
 -------------4/13/17----------------------
 Been stylizing the app to make it look more aesthetically pleasing. Also have been running into some gradle build issues that have slowed down progress. ![](https://github.com/moisescuevas46/SnapCrap/blob/master/Screenshot_20170413-082726%20(1).png)
+-----------------4/25/17-----------------------------
+fixed the gradle issues and are now bringing the project back to its current state.
